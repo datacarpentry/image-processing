@@ -5,7 +5,8 @@ permalink: /reading/
 
 ## Where to go from here
 
-- [Scikit-image YouTube tutorials](https://www.youtube.com/playlist?list=PLBKcU7Ik-ir9Fi_hM_A6_U2UTpm7ACUtl)
+- [scikit-image example gallery](https://scikit-image.org/docs/stable/auto_examples/) (runnable examples of filtering, segmentation, measurement, ...)
+- [scikit-image YouTube tutorials](https://www.youtube.com/playlist?list=PLBKcU7Ik-ir9Fi_hM_A6_U2UTpm7ACUtl)
 - [Principles of Scientific Imaging](https://imagej.net/imaging/principles)
 - [Data Handling and Management Training](https://carpentries-incubator.github.io/Data-Management-Training/)
 - [Introduction to Bioimage Analysis by Pete Bankhead](https://bioimagebook.github.io/index.html)
