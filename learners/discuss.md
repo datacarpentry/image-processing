@@ -38,3 +38,43 @@ well-suited to use in an official Data Carpentry curriculum.
 The lesson Maintainers and/or Curriculum Advisory Committee (when it
 exists) will monitor the progress of napari and other image viewers,
 and may opt to adopt a new platform in future.
+
+## Image Capture Pipeline
+
+Before image processing begins in Python, an imaging workflow translates a
+physical phenomenon into digital numbers:
+
+```
+Subject -> Imaging system -> Digital image
+```
+
+This abstract model applies not only to visible-light photography and optical
+microscopy, but also to electron microscopy, scanning probe microscopy,
+computed tomography (CT), optical coherence tomography (OCT), remote sensing,
+and astronomy. Keeping a few acquisition concepts in mind helps researchers
+interpret what pixel values actually represent:
+
+- **Illumination or probe and optics**: A sensor can only record wavelengths or
+  signals that reach it after interacting with the subject and passing through
+  lenses, apertures, or spectral filters. Lighting conditions, optical
+  aberrations, and alignment directly influence downstream measurements.
+- **Spatial sampling and resolution**: Rasterising a continuous scene onto a
+  finite pixel grid means each pixel integrates the signal over its surface
+  area. Resizing an image later interpolates existing pixel values rather than
+  recovering spatial detail that was not captured by the sensor.
+- **Quantisation and dynamic range**: Every detector has a minimum sensitivity
+  threshold and a saturation ceiling. Converting continuous intensities between
+  those limits into discrete integer values (*quantisation*) depends on bit
+  depth: 8-bit channels suffice for display, whereas 12-bit or 16-bit data are
+  often preferred in quantitative scientific imaging.
+- **Colour capture**: Many consumer colour cameras place a colour filter array
+  (most commonly a Bayer pattern) over a single sensor, so each pixel records
+  only one colour channel and the remaining channels are interpolated from
+  neighbouring pixels. Scientific instruments often avoid this interpolation by
+  capturing dedicated single-channel (monochrome or narrow-band) images.
+- **File formats and broader workflows**: Portable formats such as JPEG apply
+  lossy compression tailored to human visual perception, whereas lossless
+  formats such as TIFF (or open scientific formats) better preserve raw pixel
+  values and metadata. In practice, image analysis is also part of a broader
+  research pipeline that may include field or instrument transfer, calibration,
+  tiling or mosaicking, model inference, and archiving.

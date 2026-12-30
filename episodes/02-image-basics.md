@@ -63,6 +63,10 @@ these pixels seem to blend together to form the image we see.
 
 Real-world images are typically made up of a vast number of pixels,
 and each of these pixels is one of potentially millions of colours.
+When an imaging device records a continuous physical scene,
+its sensor samples that scene onto a finite grid of pixels:
+each pixel integrates the signal arriving across its area,
+so the pixel grid sets the finest spatial resolution stored in the digital image.
 While we will deal with pictures of such complexity in this lesson,
 let's start our exploration with just 15 pixels in a 5 x 3 matrix with 2 colours,
 and work our way up to that complexity.
@@ -583,6 +587,9 @@ Therefore, there are 256 discrete amounts of each primary colour that can be
 added to produce another colour.
 The number of discrete amounts of each colour, 256, corresponds to the number of
 bits used to hold the colour channel value, which is eight (2<sup>8</sup>\=256).
+Mapping the continuous physical intensity measured by a sensor —
+between its minimum sensitivity and maximum saturation level —
+into this finite set of discrete numerical levels is called *quantisation*.
 Since we have three channels with 8 bits for each (8+8+8=24),
 this is called 24-bit colour depth.
 
@@ -667,9 +674,11 @@ For example, we might have 8-bit colour
 or 16-bit colour
 (4 bits for red, green, and blue, plus 4 more for transparency,
 providing 16 × 16 × 16 = 4096 colours, with 16 transparency levels each).
-There are colour depths with more than eight bits per channel,
-but as the human eye can only discern approximately 10 million different colours,
-these are not often used.
+There are colour depths with more than eight bits per channel;
+although the human eye can only discern approximately 10 million different colours
+so higher bit depths are rarely needed for everyday viewing,
+12-bit and 16-bit channels are common in scientific imaging (such as microscopy and astronomy)
+to preserve finer quantisation steps for quantitative analysis.
 
 If you are using an older or inexpensive laptop screen or LCD monitor to view images,
 it may only support 18-bit colour, capable of displaying
