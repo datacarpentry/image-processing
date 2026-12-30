@@ -52,6 +52,28 @@ Some examples of image processing methods applied in research include:
 - [Estimating the population of emperor penguins](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3325796/)
 - [Global-scale analysis of marine plankton diversity](https://www.cell.com/cell/fulltext/S0092-8674\(19\)31124-9)
 
+:::::::::::::::::::::::::::::::::::::::::  callout
+
+## From physical subject to digital image
+
+Although this lesson uses visible-light photographs and microscopy images as examples,
+the same array-based processing methods apply across many scientific imaging modalities —
+including fluorescence, electron, and scanning probe microscopy,
+medical CT and optical coherence tomography, astronomy, and remote sensing.
+At an abstract level, every digital image follows the same acquisition flow:
+
+```
+Subject -> Imaging system -> Digital image
+```
+
+An imaging system (such as illumination or a physical probe, optics or filters, and a detector)
+measures a physical signal from the subject and turns it into a discrete grid of pixel values.
+Because choices made during capture affect what can be measured later,
+see the [Image Capture Pipeline](../learners/discuss.md#image-capture-pipeline) overview on the
+Discussion page for key technical considerations across imaging modalities.
+
+::::::::::::::::::::::::::::::::::::::::::::::::::
+
 With this lesson,
 we aim to provide a thorough grounding in the fundamental concepts and skills
 of working with image data in Python.
